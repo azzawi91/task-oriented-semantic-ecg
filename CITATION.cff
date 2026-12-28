@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Ten Rhythm Bytes Outperform Twenty-Eight Learned Ones in Compact ECG Codes"
+title: "Rhythm, Not Size, Limits Compact Task-Oriented ECG Codes on Unseen Patients"
 authors:
   - family-names: Azzawi
     given-names: Mustafa A.
     orcid: "https://orcid.org/0000-0002-9360-4174"
-version: 4.0.0
-date-released: 2026-11-28
+version: 5.2.0
+date-released: 2026-12-26
 repository-code: "https://github.com/azzawi91/task-oriented-semantic-ecg"
 license: MIT
