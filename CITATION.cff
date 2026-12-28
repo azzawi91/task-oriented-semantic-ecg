@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Rhythm, Not Size, Limits Compact Task-Oriented ECG Codes on Unseen Patients"
+title: "Compact Task-Oriented ECG Codes on Unseen Patients Are Limited by Rhythm, Not Size"
 authors:
   - family-names: Azzawi
     given-names: Mustafa A.

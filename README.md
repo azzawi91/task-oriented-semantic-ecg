@@ -1,6 +1,6 @@
-# Rhythm, not size, limits compact ECG codes
+# Compact ECG codes are limited by rhythm, not size
 
-**A compact ECG code must carry beat timing.** Code, results and figures for the manuscript "Rhythm, Not Size, Limits Compact Task-Oriented ECG Codes on Unseen Patients".
+**A compact ECG code must carry beat timing.** Code, results and figures for the manuscript "Compact Task-Oriented ECG Codes on Unseen Patients Are Limited by Rhythm, Not Size".
 
 A wearable ECG patch normally sends the waveform, or a compressed version of it, and a computer at the other end decides whether the rhythm is abnormal. If the receiver only needs the *decision*, the patch can send a code of a few bytes instead. This project asks what limits such a code on patients and databases it has never seen: how many bytes it has, or what the bytes hold.
 
